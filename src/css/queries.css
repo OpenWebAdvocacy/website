@@ -398,15 +398,6 @@
     line-height: 1.35;
   }
 
-  .campaign-banner__units > span {
-    display: flex;
-    align-items: baseline;
-    justify-content: center;
-    gap: 0.2em;
-    min-height: 0;
-    padding-block: 0.2rem;
-  }
-
   .campaign-banner__sign {
     display: flex;
     align-items: center;

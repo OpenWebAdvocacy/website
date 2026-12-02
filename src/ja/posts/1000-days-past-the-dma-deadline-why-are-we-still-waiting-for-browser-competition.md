@@ -84,7 +84,7 @@ Apple gives Safari fine-grained control over its own security sandbox profiles b
 
 ### Apple’s In-App Browser Locked to Safari
 
-On desktop, whenever you used to open a link it would open in your default browser. When Apple built its in-app browser, it **locked it to Safari** and removed that choice from the user. That means your extensions, privacy settings and preferences are ignored. Our proposal is simple: websites should open in-app using the user's chosen default browser instead of Safari.
+On desktop, whenever you used to open a link it would open in your default browser. When Apple built its in-app browser, it **locked it to Safari** and removed that choice from the user. That means your extensions, privacy settings and preferences are ignored. Our proposal is simple, websites should open in-app using the user's chosen default browser instead of Safari.
 
 ### Numerous additional barriers
 

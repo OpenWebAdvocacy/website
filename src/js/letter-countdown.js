@@ -10,11 +10,16 @@ if (letterBanner && Number.isFinite(letterDeadline)) {
   let frame;
   let timeout;
   let lastSecond;
+  let inViewport = true;
 
   function updateLetterCountdown() {
     const remaining = letterDeadline - Date.now();
     if (remaining <= 0) {
       letterBanner.hidden = true;
+      return;
+    }
+    if (!inViewport) {
+      timeout = setTimeout(updateLetterCountdown, Math.min(remaining, 2147483647));
       return;
     }
 
@@ -51,4 +56,12 @@ if (letterBanner && Number.isFinite(letterDeadline)) {
   document.addEventListener('visibilitychange', refreshLetterCountdown);
   window.addEventListener('pageshow', refreshLetterCountdown);
   refreshLetterCountdown();
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      inViewport = entries[entries.length - 1].isIntersecting;
+      refreshLetterCountdown();
+    });
+    observer.observe(letterBanner);
+  }
 }

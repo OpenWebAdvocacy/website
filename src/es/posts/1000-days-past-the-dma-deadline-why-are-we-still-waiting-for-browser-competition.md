@@ -1,7 +1,11 @@
 ---
 title: >-
-  1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser
+  1000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser
   Competition?
+titleHtml: >-
+  <span style="color: var(--body-text);"><span style="color:
+  var(--main-color);"><u>1000 Days</u></span> Past the DMA Deadline: Why Are We
+  Still Waiting for Browser Competition?</span>
 date: '2026-12-02'
 tags:
   - Policy
@@ -22,9 +26,9 @@ layout: layouts/post.njk
 translated: false
 ---
 
-**Apple was legally required to comply with the Digital Markets Act 1,000 days ago**. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.
+**Apple was <span style="color: var(--main-color);">legally required to comply</span> with the Digital Markets Act <span style="color: var(--main-color);"><u>1000</u> days ago</span>**. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.
 
-Article 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations **be effective** in achieving their objectives. A compliance measure that leaves **100% of consumers and businesses unable to enjoy their rights** to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is **demonstrably ineffective** and **therefore does not comply with the DMA**.
+Article 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations **be effective** in achieving their objectives. A compliance measure that leaves **100% of consumers and businesses unable to enjoy their rights** to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is **demonstrably ineffective and therefore <span style="color: var(--main-color);">does not comply with the DMA</span>**.
 
 {% include "partials/last-day-banner.njk" %}
 
@@ -80,7 +84,7 @@ Apple gives Safari fine-grained control over its own security sandbox profiles b
 
 ### Apple’s In-App Browser Locked to Safari
 
-In the good old days on desktop, whenever you used to open a link it would open in your default browser. When Apple built its in-app browser, it **locked it to Safari** and removed that choice from the user. That means your extensions, privacy settings and preferences are ignored. Our proposal is simple: websites should open in-app using the user's chosen default browser instead of Safari.
+On desktop, whenever you used to open a link it would open in your default browser. When Apple built its in-app browser, it **locked it to Safari** and removed that choice from the user. That means your extensions, privacy settings and preferences are ignored. Our proposal is simple: websites should open in-app using the user's chosen default browser instead of Safari.
 
 ### Numerous additional barriers
 

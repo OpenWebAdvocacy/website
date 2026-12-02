@@ -28,9 +28,10 @@ if (banner) {
   let frame;
   let timer;
   let lastSecond;
+  let inViewport = true;
 
   async function rollDays(total) {
-    if (!total || reducedMotion.matches || document.hidden) return;
+    if (!total || reducedMotion.matches || document.hidden || !inViewport) return;
 
     // Hold at zero while the page settles, using the final number for its width.
     const number = count.parentElement;
@@ -44,7 +45,7 @@ if (banner) {
     await new Promise(resolve => setTimeout(resolve, 500));
     delete number.dataset.pending;
     if (
-      banner.hidden || reducedMotion.matches || document.hidden ||
+      banner.hidden || reducedMotion.matches || document.hidden || !inViewport ||
       count.textContent !== numberFormat.format(total)
     ) return;
 
@@ -73,7 +74,7 @@ if (banner) {
     const started = performance.now();
     function advance(now) {
       if (!dial.isConnected) return;
-      const progress = document.hidden || banner.hidden || reducedMotion.matches
+      const progress = document.hidden || banner.hidden || reducedMotion.matches || !inViewport
         ? 1
         : Math.min(1, Math.max(0, (now - started) / 3200));
 
@@ -129,6 +130,10 @@ if (banner) {
       banner.hidden = true;
       return;
     }
+    if (!inViewport) {
+      timer = setTimeout(tick, Math.min(remaining, 2147483647));
+      return;
+    }
 
     const seconds = Math.floor(remaining / 1000);
     if (seconds !== lastSecond) {
@@ -165,4 +170,12 @@ if (banner) {
   document.addEventListener('visibilitychange', refresh);
   window.addEventListener('pageshow', refresh);
   refresh();
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      inViewport = entries[entries.length - 1].isIntersecting;
+      refresh();
+    });
+    observer.observe(banner);
+  }
 }

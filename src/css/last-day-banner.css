@@ -1,0 +1,19 @@
+.eu-campaign--last-day[hidden],
+.eu-campaign--last-day [hidden] {
+  display: none;
+}
+
+.eu-campaign--last-day .last-day-banner__clock {
+  margin-top: 1.5rem;
+  gap: 0.45rem;
+}
+
+.eu-campaign--last-day .campaign-banner__countdown {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.eu-campaign--last-day .last-day-banner__message {
+  margin-top: 1.4rem;
+  text-wrap: pretty;
+}

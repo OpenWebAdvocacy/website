@@ -3,7 +3,7 @@
 {% block content %}
   <article class="h-entry">
     <div class="[ post ] [ flow wrapper ]">
-      <h1 class="post-title">{{ title }}</h1>
+      <h1 class="post-title">{% if titleHtml %}{{ titleHtml | safe }}{% else %}{{ title }}{% endif %}</h1>
       {% include "partials/post-meta.njk" %}
       {% if europeRalliesBanner %}
         {% from "partials/europe-rallies-banners.njk" import compactCampaignBanner %}

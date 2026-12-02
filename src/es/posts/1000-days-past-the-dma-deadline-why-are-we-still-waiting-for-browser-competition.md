@@ -26,7 +26,7 @@ layout: layouts/post.njk
 translated: false
 ---
 
-**Apple was <span style="color: var(--main-color);">legally required to comply</span> with the Digital Markets Act <span style="color: var(--main-color);"><u>1,000</u> days ago</span>**. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.
+**Apple was <span style="color: var(--main-color);">legally required to comply</span> with the Digital Markets Act <span style="color: var(--main-color);">1,000 days ago</span>**. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.
 
 [Article 8(1)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R1925#:~:text=shall%20be%20effective%20in%20achieving%20the%20objectives%20of%20this%20Regulation%20and%20of%20the%20relevant%20obligation) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations **be effective** in achieving their objectives. A compliance measure that leaves **100% of consumers and businesses unable to enjoy their rights** to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is **demonstrably ineffective and therefore <span style="color: var(--main-color);">does not comply with the DMA</span>**.
 
@@ -68,7 +68,7 @@ However, in announcing its reversal, [Apple explicitly stated that web apps woul
 
 ### Contractual Barriers
 
-Apple imposes an aggressive, one-sided, opaque and disproportionate contract governing browser vendors' access to essential APIs. This contract has no regard for the conditions in Article 6(7) **that the restrictions must be security measures that are proportionate, strictly necessary and duly justified by Apple.**
+Apple imposes an [aggressive, one-sided, opaque and disproportionate contract](https://open-web-advocacy.org/files/Apple%20Browser%20Engine%20Entitlement%20Contact%20%282024-10-23%29.pdf) governing browser vendors' access to essential APIs. This contract has no regard for the conditions in Article 6(7) **that the restrictions must be security measures that are proportionate, strictly necessary and duly justified by Apple.**
 
 ### BrowserEngineKit and API Access
 
@@ -84,7 +84,7 @@ Apple gives Safari fine-grained control over its own security sandbox profiles b
 
 ### Apple’s In-App Browser Locked to Safari
 
-On desktop, the expectation has long been that links open in your default browser. When Apple built its in-app browser, it **locked it to Safari** and removed that choice from the user. That means your extensions, privacy settings and preferences are ignored. Our proposal is simple, websites should open in-app using the user's chosen default browser instead of Safari.
+On desktop, the expectation has long been that links open in your default browser. When Apple built its in-app browser, it **locked it to Safari** and removed that choice from the user. That means your extensions, privacy settings and preferences are ignored. Our proposal is simple: websites should open in-app using the user's chosen default browser instead of Safari.
 
 ### Numerous additional barriers
 

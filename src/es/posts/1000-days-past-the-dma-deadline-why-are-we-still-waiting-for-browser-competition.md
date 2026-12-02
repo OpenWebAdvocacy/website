@@ -72,7 +72,7 @@ Apple imposes an aggressive, one-sided, opaque and disproportionate contract gov
 
 ### BrowserEngineKit and API Access
 
-The APIs Apple provides to browser vendors are incomplete, unstable and fail to meet the requirements of Article 6(7). Apple maintains extensive exclusive access to privileged APIs which are essential for browsers and the web to compete.
+The APIs Apple provides to browser vendors are incomplete, unstable and fail to meet the requirements of Article 6(7). Safari maintains extensive exclusive access to privileged APIs which are essential for browsers and the web to compete.
 
 ### Web Developer Testing
 
@@ -84,7 +84,7 @@ Apple gives Safari fine-grained control over its own security sandbox profiles b
 
 ### Apple’s In-App Browser Locked to Safari
 
-On desktop, whenever you used to open a link it would open in your default browser. When Apple built its in-app browser, it **locked it to Safari** and removed that choice from the user. That means your extensions, privacy settings and preferences are ignored. Our proposal is simple, websites should open in-app using the user's chosen default browser instead of Safari.
+On desktop, the expectation has long been that links open in your default browser. When Apple built its in-app browser, it **locked it to Safari** and removed that choice from the user. That means your extensions, privacy settings and preferences are ignored. Our proposal is simple, websites should open in-app using the user's chosen default browser instead of Safari.
 
 ### Numerous additional barriers
 

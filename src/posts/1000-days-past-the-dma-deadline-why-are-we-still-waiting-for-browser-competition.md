@@ -41,7 +41,7 @@ Critically, as we have [previously discussed](https://open-web-advocacy.org/blog
 > This limits the competitive constraint that web apps pose on native apps, which in turn protects and benefits Apple’s App Store revenues.
 > <cite>[UK CMA – Interim Report into Mobile Ecosystems](https://www.gov.uk/government/publications/mobile-ecosystems-market-study-interim-report/interim-report)</cite>
 
-Longtime readers may recall that [Apple was so alarmed at the prospect of competing browser engines powering fully capable web apps on iOS](https://open-web-advocacy.org/blog/apple-on-course-to-break-all-web-apps-in-eu-within-20-days/) that it broke web app functionality altogether in the EU in the iOS 17.4 beta. Had Apple not reversed its decision, this would have had a chilling effect on web app development globally, as businesses would be reluctant to invest in a technology whose viability in entire markets could be undermined at Apple's discretion.
+Longtime readers may recall that [Apple was so alarmed at the prospect of competing browser engines powering fully capable web apps on iOS](https://open-web-advocacy.org/blog/apple-on-course-to-break-all-web-apps-in-eu-within-20-days/) that it broke web app functionality altogether in the EU in the iOS 17.4 beta.
 
 Following an enormous campaign by OWA, the wider web community and intervention by the European Commission, [Apple backed down](https://open-web-advocacy.org/blog/apple-backs-off-killing-web-apps/).
 

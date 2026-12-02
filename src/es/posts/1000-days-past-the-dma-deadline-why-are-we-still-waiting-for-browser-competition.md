@@ -1,10 +1,10 @@
 ---
 title: >-
-  1000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser
+  1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser
   Competition?
 titleHtml: >-
   <span style="color: var(--body-text);"><span style="color:
-  var(--main-color);"><u>1000 Days</u></span> Past the DMA Deadline: Why Are We
+  var(--main-color);"><u>1,000 Days</u></span> Past the DMA Deadline: Why Are We
   Still Waiting for Browser Competition?</span>
 date: '2026-12-02'
 tags:
@@ -26,9 +26,9 @@ layout: layouts/post.njk
 translated: false
 ---
 
-**Apple was <span style="color: var(--main-color);">legally required to comply</span> with the Digital Markets Act <span style="color: var(--main-color);"><u>1000</u> days ago</span>**. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.
+**Apple was <span style="color: var(--main-color);">legally required to comply</span> with the Digital Markets Act <span style="color: var(--main-color);"><u>1,000</u> days ago</span>**. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.
 
-Article 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations **be effective** in achieving their objectives. A compliance measure that leaves **100% of consumers and businesses unable to enjoy their rights** to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is **demonstrably ineffective and therefore <span style="color: var(--main-color);">does not comply with the DMA</span>**.
+[Article 8(1)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R1925#:~:text=shall%20be%20effective%20in%20achieving%20the%20objectives%20of%20this%20Regulation%20and%20of%20the%20relevant%20obligation) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations **be effective** in achieving their objectives. A compliance measure that leaves **100% of consumers and businesses unable to enjoy their rights** to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is **demonstrably ineffective and therefore <span style="color: var(--main-color);">does not comply with the DMA</span>**.
 
 {% include "partials/last-day-banner.njk" %}
 
@@ -98,7 +98,7 @@ The reason we have identified these specific barriers is that they are concrete 
 
 Crucially, these barriers work in concert. Removing some while leaving others in place will not deliver effective competition. The benefits of browser engine and web app competition can only be realised when browser vendors are actually able to bring their own engines to iOS, upgrade their existing EU users and power web apps using their own engines. Unless these barriers are removed to the extent that browser vendors can practically achieve this, Apple will have succeeded in preventing the DMA from delivering one of its key objectives.
 
-Apple cannot be allowed to indefinitely frustrate the objectives of the DMA through successive rounds of ineffective compliance measures. 1000 days is enough, the Commission must now move beyond dialogue, commence formal enforcement proceedings and **compel Apple to remove the remaining barriers to fair and effective browser, browser engine and web app competition.**
+Apple cannot be allowed to indefinitely frustrate the objectives of the DMA through successive rounds of ineffective compliance measures. 1,000 days is enough, the Commission must now move beyond dialogue, commence formal enforcement proceedings and **compel Apple to remove the remaining barriers to fair and effective browser, browser engine and web app competition.**
 
 {% from "partials/europe-rallies-banners.njk" import campaignBanner %}
 {{ campaignBanner("rally", "europe-rallies-sign") | trim | safe }}

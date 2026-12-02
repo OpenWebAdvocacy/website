@@ -4,15 +4,13 @@
   <div>
     <strong class="campaign-banner__title">{{ banner.title }}</strong>
     <strong>{{ banner.closes }} <time datetime="2026-12-03T09:00:00+01:00">{{ banner.date }}</time></strong>
-    <p class="campaign-banner__elapsed" data-start="2024-03-07" hidden>{{ banner.elapsedBefore }}<strong><span></span>{{ banner.elapsedUnit }}</strong>{{ banner.elapsedAfter }}</p>
+    <p class="campaign-banner__elapsed" data-start="2024-03-07" hidden>{{ banner.elapsedBefore }}<strong><span class="campaign-banner__number"><span class="campaign-banner__count"></span></span>{{ banner.elapsedUnit }}</strong>{{ banner.elapsedAfter }}</p>
   </div>
   <div class="campaign-banner__actions">
     <div class="campaign-banner__clock" hidden>
-      <span>{{ banner.countdown }}</span>
-      <div class="campaign-banner__units" role="timer" aria-label="{{ banner.countdown }}">
-        {% for unit in banner.units %}
-          <span><b></b>{{ unit }}</span>
-        {% endfor %}
+      <span><strong>{{ banner.lastCall }}</strong> {{ banner.countdown }}</span>
+      <div class="campaign-banner__countdown" role="timer" aria-live="off" aria-label="{{ banner.countdown }}">
+        <span class="campaign-banner__time" aria-hidden="true"></span><span class="campaign-banner__fraction" aria-hidden="true"></span>
       </div>
     </div>
     <a class="campaign-banner__sign" href="{{ letterUrl }}">

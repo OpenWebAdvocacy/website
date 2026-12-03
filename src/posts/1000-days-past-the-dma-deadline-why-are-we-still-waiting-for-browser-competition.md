@@ -8,8 +8,6 @@ hideExtrasOnMobile: true
 pageCriticalStyles:
   - /css/europe-rallies-banners.css
   - /css/last-day-banner.css
-pageNonCriticalScripts:
-  - /js/letter-countdown.js
 ---
 
 **Apple was <span style="color: var(--main-color);">legally required to comply</span> with the Digital Markets Act <span style="color: var(--main-color);">1,000 days ago</span>**. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.

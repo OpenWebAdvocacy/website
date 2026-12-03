@@ -1,7 +1,7 @@
 import { now as currentTime } from './clock.js';
 
 const letterBanner = document.querySelector('.eu-campaign--last-day');
-const letterDeadline = Date.parse(document.querySelector('.campaign-banner time')?.dateTime);
+const letterDeadline = Date.parse(letterBanner?.dataset.deadline);
 
 if (letterBanner && Number.isFinite(letterDeadline)) {
   const clock = letterBanner.querySelector('.campaign-banner__clock');

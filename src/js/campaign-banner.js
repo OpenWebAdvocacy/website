@@ -3,24 +3,11 @@ import { now as currentTime } from './clock.js';
 const banner = document.querySelector('.campaign-banner');
 
 if (banner) {
-  const deadline = Date.parse(banner.querySelector('time').dateTime);
-  const title = banner.querySelector('.campaign-banner__title');
-  const closingDate = banner.querySelector('.campaign-banner__deadline');
-  const letterLink = banner.querySelector('.campaign-banner__sign');
-  const clock = banner.querySelector('.campaign-banner__clock');
-  const countdown = clock.querySelector('[role="timer"]');
-  const label = countdown.getAttribute('aria-label');
-  const time = clock.querySelector('.campaign-banner__time');
-  const fraction = clock.querySelector('.campaign-banner__fraction');
-
   const elapsed = banner.querySelector('.campaign-banner__elapsed');
   const count = elapsed.querySelector('.campaign-banner__count');
   const start = Date.parse(elapsed.dataset.start);
   const language = document.documentElement.lang;
   const numberFormat = new Intl.NumberFormat(language);
-  const units = ['hour', 'minute', 'second'].map(
-    unit => new Intl.NumberFormat(language, {style: 'unit', unit, unitDisplay: 'long'})
-  );
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
   // Use the Brussels calendar date so all visitors see the same elapsed day.
@@ -30,9 +17,8 @@ if (banner) {
     month: '2-digit',
     day: '2-digit'
   });
-  let frame;
   let timer;
-  let lastSecond;
+  let firstVisit = true;
   let inViewport = true;
 
   async function rollDays(total) {
@@ -117,64 +103,24 @@ if (banner) {
     const days = Math.max(0, (calendarDay - start) / 86400000);
     const formatted = numberFormat.format(days);
     if (count.textContent !== formatted) {
-      const firstVisit = elapsed.hidden;
-      if (!firstVisit) {
-        elapsed.querySelector('.campaign-banner__dial')?.remove();
-        count.classList.remove('campaign-banner__count--rolling');
-      }
+      elapsed.querySelector('.campaign-banner__dial')?.remove();
+      count.classList.remove('campaign-banner__count--rolling');
       count.textContent = formatted;
-      elapsed.hidden = false;
-      if (firstVisit) rollDays(days);
+    }
+    if (firstVisit) {
+      firstVisit = false;
+      rollDays(days);
     }
   }
 
   function tick() {
     const now = currentTime();
-    const remaining = deadline - now;
-    if (remaining <= 0) {
-      banner.classList.add('campaign-banner--expired');
-      title.textContent = title.dataset.expiredTitle;
-      banner.setAttribute('aria-label', title.textContent);
-      closingDate.hidden = true;
-      clock.hidden = true;
-      letterLink.querySelector('.campaign-banner__button-label').textContent = letterLink.dataset.readLabel;
-      updateDays(now);
-      timer = setTimeout(tick, 60000 - (now % 60000));
-      return;
-    }
-    if (!inViewport) {
-      timer = setTimeout(tick, Math.min(remaining, 2147483647));
-      return;
-    }
-
-    const seconds = Math.floor(remaining / 1000);
-    if (seconds !== lastSecond) {
-      lastSecond = seconds;
-      const values = [
-        Math.floor(seconds / 3600),
-        Math.floor(seconds / 60) % 60,
-        seconds % 60
-      ];
-      time.textContent = values.map(value => String(value).padStart(2, '0')).join(':');
-      const duration = values.map((value, index) => units[index].format(value)).join(' ');
-      countdown.setAttribute('aria-label', `${label} ${duration}`);
-      updateDays(now);
-      clock.hidden = false;
-    }
-
-    if (reducedMotion.matches) {
-      timer = setTimeout(tick, Math.min(remaining, (remaining % 1000) + 1));
-    } else {
-      const hundredths = Math.floor((remaining % 1000) / 10);
-      fraction.textContent = '.' + String(hundredths).padStart(2, '0');
-      frame = requestAnimationFrame(tick);
-    }
+    updateDays(now);
+    timer = setTimeout(tick, 60000 - (now % 60000));
   }
 
   function refresh() {
-    cancelAnimationFrame(frame);
     clearTimeout(timer);
-    fraction.hidden = reducedMotion.matches;
     if (!document.hidden) tick();
   }
 

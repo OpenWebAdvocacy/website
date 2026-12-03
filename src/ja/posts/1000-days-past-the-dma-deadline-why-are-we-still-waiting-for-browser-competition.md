@@ -18,8 +18,6 @@ hideExtrasOnMobile: true
 pageCriticalStyles:
   - /css/europe-rallies-banners.css
   - /css/last-day-banner.css
-pageNonCriticalScripts:
-  - /js/letter-countdown.js
 permalink: >-
   /ja/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/index.html
 layout: layouts/post.njk

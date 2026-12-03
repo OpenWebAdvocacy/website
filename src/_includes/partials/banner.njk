@@ -1,6 +1,6 @@
 {% set banner = languages_base[page.lang].campaignBanner %}
 {% set letterUrl = "https://action.open-web-advocacy.org/" %}
-<section class="campaign-banner" aria-label="{{ banner.title }}">
+<section class="campaign-banner campaign-banner--expired" aria-label="{{ banner.readTitle }}">
   <div class="campaign-banner__document" aria-hidden="true">
     <svg viewBox="0 0 88 72" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
       <rect x="6" y="12" width="76" height="50" rx="6"/>
@@ -8,22 +8,14 @@
     </svg>
   </div>
   <div class="campaign-banner__content">
-    <strong class="campaign-banner__title" data-expired-title="{{ banner.readTitle }}">{{ banner.title }}</strong>
-    <strong class="campaign-banner__deadline">{{ banner.closes }} <time datetime="2026-12-03T09:00:00+01:00">{{ banner.date }}</time></strong>
-    <p class="campaign-banner__elapsed" data-start="2024-03-07" hidden>
-      <span class="campaign-banner__elapsed-copy">{{ banner.elapsedBefore }}<strong><span class="campaign-banner__number"><span class="campaign-banner__count"></span></span>{{ banner.elapsedUnit }}</strong>{{ banner.elapsedAfter }}</span>
+    <strong class="campaign-banner__title">{{ banner.readTitle }}</strong>
+    <p class="campaign-banner__elapsed" data-start="2024-03-07">
+      <span class="campaign-banner__elapsed-copy">{{ banner.elapsedBefore }}<strong><span class="campaign-banner__number"><span class="campaign-banner__count">0</span></span>{{ banner.elapsedUnit }}</strong>{{ banner.elapsedAfter }}</span>
     </p>
   </div>
   <div class="campaign-banner__actions">
-    <div class="campaign-banner__clock" hidden>
-      <span><strong>{{ banner.lastCall }}</strong> {{ banner.countdown }}</span>
-      <div class="campaign-banner__countdown" role="timer" aria-live="off" aria-label="{{ banner.countdown }}">
-        <span class="campaign-banner__time" aria-hidden="true"></span><span class="campaign-banner__fraction" aria-hidden="true"></span>
-      </div>
-    </div>
-    <a class="campaign-banner__sign" href="{{ letterUrl }}" data-read-label="{{ banner.read }}">
-      <span class="campaign-banner__sign-icon" aria-hidden="true">✍️</span>
-      <span class="campaign-banner__button-label">{{ banner.sign }}</span>
+    <a class="campaign-banner__sign" href="{{ letterUrl }}">
+      <span class="campaign-banner__button-label">{{ banner.read }}</span>
     </a>
   </div>
 </section>

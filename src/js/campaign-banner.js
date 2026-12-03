@@ -1,7 +1,12 @@
+import { now as currentTime } from './clock.js';
+
 const banner = document.querySelector('.campaign-banner');
 
 if (banner) {
   const deadline = Date.parse(banner.querySelector('time').dateTime);
+  const title = banner.querySelector('.campaign-banner__title');
+  const closingDate = banner.querySelector('.campaign-banner__deadline');
+  const letterLink = banner.querySelector('.campaign-banner__sign');
   const clock = banner.querySelector('.campaign-banner__clock');
   const countdown = clock.querySelector('[role="timer"]');
   const label = countdown.getAttribute('aria-label');
@@ -124,10 +129,17 @@ if (banner) {
   }
 
   function tick() {
-    const now = Date.now();
+    const now = currentTime();
     const remaining = deadline - now;
     if (remaining <= 0) {
-      banner.hidden = true;
+      banner.classList.add('campaign-banner--expired');
+      title.textContent = title.dataset.expiredTitle;
+      banner.setAttribute('aria-label', title.textContent);
+      closingDate.hidden = true;
+      clock.hidden = true;
+      letterLink.querySelector('.campaign-banner__button-label').textContent = letterLink.dataset.readLabel;
+      updateDays(now);
+      timer = setTimeout(tick, 60000 - (now % 60000));
       return;
     }
     if (!inViewport) {

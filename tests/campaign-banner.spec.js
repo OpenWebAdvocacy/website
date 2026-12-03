@@ -23,17 +23,29 @@ test('the four-digit day roll fits the final number, including its comma', async
   await expect(number).toHaveText('1,000');
 });
 
-test('the last-call clock shows total hours and hundredths and expires at the deadline', async ({page}) => {
+test('the last-call clock switches to reading the letter at the deadline', async ({page}) => {
   await page.clock.setFixedTime(new Date('2026-12-01T23:59:58.370Z'));
   await page.goto('/');
   const banner = page.locator('.campaign-banner');
+  await expect(banner.locator('.campaign-banner__deadline')).toBeVisible();
+  await expect(banner.getByRole('link', {name: 'SIGN LETTER'})).toBeVisible();
   await expect(banner).toContainText('Last call for signatures. Signing closes:');
   await expect(banner.getByRole('timer')).toHaveText('32:00:01.63');
   await expect(banner.getByRole('timer')).toHaveAccessibleName(/32 hours 0 minutes 1 second/);
   await page.clock.setFixedTime(new Date('2026-12-03T07:59:59.990Z'));
   await expect(banner.getByRole('timer')).toHaveText('00:00:00.01');
   await page.clock.setFixedTime(new Date('2026-12-03T08:00:00Z'));
-  await expect(banner).toBeHidden();
+  await expect(banner).toBeVisible();
+  await expect(banner.locator('.campaign-banner__title')).toHaveText('READ THE OPEN LETTER ASKING THE EU FOR REAL BROWSER COMPETITION ON iOS');
+  await expect(banner).toHaveAccessibleName('READ THE OPEN LETTER ASKING THE EU FOR REAL BROWSER COMPETITION ON iOS');
+  await expect(banner.locator('.campaign-banner__deadline')).toBeHidden();
+  await expect(banner.locator('.campaign-banner__clock')).toBeHidden();
+  await expect(banner.getByRole('link', {name: 'Read the Letter'})).toBeVisible();
+  await expect(banner.locator('.campaign-banner__sign-icon')).toBeHidden();
+  await expect(banner.locator('.campaign-banner__elapsed')).toBeVisible();
   await page.reload();
-  await expect(banner).toBeHidden();
+  await expect(banner).toBeVisible();
+  await expect(banner.getByRole('link', {name: 'Read the Letter'})).toBeVisible();
+  await expect(banner.locator('.campaign-banner__deadline')).toBeHidden();
+  await expect(banner.locator('.campaign-banner__clock')).toBeHidden();
 });

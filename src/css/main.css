@@ -1579,6 +1579,8 @@ img.rounded {
 .campaign-banner__number {
   position: relative;
   display: inline-block;
+  min-inline-size: 4.5ch;
+  text-align: end;
   font-family: Arial, sans-serif;
   font-kerning: none;
   line-height: 1;

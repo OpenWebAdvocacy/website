@@ -1,3 +1,5 @@
+import { now as currentTime } from './clock.js';
+
 const letterBanner = document.querySelector('.eu-campaign--last-day');
 const letterDeadline = Date.parse(document.querySelector('.campaign-banner time')?.dateTime);
 
@@ -13,7 +15,7 @@ if (letterBanner && Number.isFinite(letterDeadline)) {
   let inViewport = true;
 
   function updateLetterCountdown() {
-    const remaining = letterDeadline - Date.now();
+    const remaining = letterDeadline - currentTime();
     if (remaining <= 0) {
       letterBanner.hidden = true;
       return;

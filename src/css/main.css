@@ -1668,6 +1668,108 @@ img.rounded {
   font-size: 0.65em;
 }
 
+.campaign-banner__document {
+  display: none;
+}
+
+/* The letter remains available after signatures close. */
+.campaign-banner--expired,
+.campaign-banner--expired * {
+  box-sizing: border-box;
+}
+
+.campaign-banner--expired {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  grid-template-columns: clamp(4.5rem, 8vw, 8rem) minmax(0, 1fr) clamp(14rem, 26vw, 27.5rem);
+  gap: clamp(1.25rem, 2.25vw, 2.25rem);
+  margin: 0.7rem clamp(1rem, 3vw, 3rem) 1.05rem;
+  padding: clamp(0.5rem, 0.65vw, 0.65rem) clamp(1rem, 2.5vw, 2.5rem);
+  border: 1px solid #f5cdb7;
+  border-radius: 1.1rem;
+  background: #fff4ed;
+  box-shadow: 0 2px 4px rgb(154 53 19 / 8%);
+}
+
+.campaign-banner--expired .campaign-banner__document {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  padding-inline-end: clamp(1rem, 2vw, 2rem);
+  border-inline-end: 1px solid #cd4c1d;
+  color: #cd4c1d;
+}
+
+.campaign-banner__document svg {
+  width: 100%;
+  max-width: 4.2rem;
+  height: auto;
+}
+
+.campaign-banner--expired .campaign-banner__title {
+  margin: 0;
+  color: #a43610;
+  font-size: clamp(1.125rem, 2vw, 2.125rem);
+  font-weight: 850;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+
+.campaign-banner--expired .campaign-banner__elapsed {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.5rem 0 0;
+  padding: 0.25rem 1.25rem;
+  border: 0;
+  border-radius: 2rem;
+  background: #fbe1d4;
+  color: #773314;
+  font-size: clamp(0.875rem, 1.2vw, 1rem);
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.campaign-banner--expired .campaign-banner__elapsed strong {
+  font-size: 1.4em;
+}
+
+.campaign-banner--expired .campaign-banner__actions {
+  align-self: stretch;
+  align-content: center;
+  padding-inline-start: clamp(1.25rem, 2.5vw, 2.5rem);
+  border-inline-start: 1px solid #f1cdbd;
+}
+
+.campaign-banner--expired .campaign-banner__sign {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  min-height: 3.5rem;
+  padding: 0.65rem 1.25rem;
+  border: 1px solid #bb3f0d;
+  border-radius: 1.25rem;
+  background: #c94713;
+  box-shadow: 0 3px 6px rgb(154 53 19 / 14%);
+  font-size: clamp(1.125rem, 1.6vw, 1.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.campaign-banner--expired .campaign-banner__sign:is(:hover, :focus-visible) {
+  background: var(--main-dark);
+}
+
+.campaign-banner--expired .campaign-banner__sign-icon {
+  display: none;
+}
+
 /* Language Picker and modal */
 
 .language-picker {

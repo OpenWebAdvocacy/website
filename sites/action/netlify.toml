@@ -1,0 +1,28 @@
+# Separate Netlify project: set its base directory to sites/action in the UI.
+# Set GIT_LFS_ENABLED=true in the UI so the PNG assets are fetched during checkout.
+# The supplied public files are already built and must be published unchanged.
+[build]
+command = ""
+publish = "public"
+
+[build.processing.html]
+pretty_urls = false
+
+# Preserve the URL used by the previous application and existing external links.
+[[redirects]]
+from = "/supporting-notes"
+to = "/supporting-notes.html"
+status = 200
+force = true
+
+[[headers]]
+for = "/*"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
+  X-Content-Type-Options = "nosniff"
+  Referrer-Policy = "no-referrer"
+  Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+  Strict-Transport-Security = "max-age=31536000"
+  # Both HTML pages share this inline style block and embed their fonts as data URLs.
+  # Recalculate the SHA-256 hash if that style block is ever intentionally changed.
+  Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-ZDpHMrEmfzeRyA9BU6fRttX8kqTA0D1ihOsJRT01lKM='; img-src 'self' blob:; connect-src 'self'; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"

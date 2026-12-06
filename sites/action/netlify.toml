@@ -23,6 +23,6 @@ for = "/*"
   Referrer-Policy = "no-referrer"
   Permissions-Policy = "camera=(), microphone=(), geolocation=()"
   Strict-Transport-Security = "max-age=31536000"
-  # Both HTML pages share this inline style block and embed their fonts as data URLs.
-  # Recalculate the SHA-256 hash if that style block is ever intentionally changed.
-  Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-ZDpHMrEmfzeRyA9BU6fRttX8kqTA0D1ihOsJRT01lKM='; img-src 'self' blob:; connect-src 'self'; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+  # Both HTML pages embed their fonts as data URLs; allow each page's inline style block.
+  # Recalculate the corresponding SHA-256 hash whenever either style block changes.
+  Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-ZDpHMrEmfzeRyA9BU6fRttX8kqTA0D1ihOsJRT01lKM=' 'sha256-lLdqlpKk59zIbmN1DEY44GsC1PQkRZlWxajdMDRGFbY='; img-src 'self' blob:; connect-src 'self'; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"

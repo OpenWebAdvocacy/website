@@ -1,0 +1,59 @@
+# Set this project's base directory to sites/letter in the Netlify UI.
+# Set GIT_LFS_ENABLED=true in the UI so the PNG assets are fetched at checkout.
+[build]
+command = ""
+publish = "public"
+
+[build.processing.html]
+pretty_urls = false
+
+# Preserve links to the original translated pages using the single HTML file.
+[[redirects]]
+from = "/fr"
+to = "/?lang=fr"
+status = 301
+
+[[redirects]]
+from = "/fr/"
+to = "/?lang=fr"
+status = 301
+
+[[redirects]]
+from = "/es"
+to = "/?lang=es"
+status = 301
+
+[[redirects]]
+from = "/es/"
+to = "/?lang=es"
+status = 301
+
+[[redirects]]
+from = "/nl"
+to = "/?lang=nl"
+status = 301
+
+[[redirects]]
+from = "/nl/"
+to = "/?lang=nl"
+status = 301
+
+[[redirects]]
+from = "/cs"
+to = "/?lang=cs"
+status = 301
+
+[[redirects]]
+from = "/cs/"
+to = "/?lang=cs"
+status = 301
+
+[[headers]]
+for = "/*"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
+  X-Content-Type-Options = "nosniff"
+  Referrer-Policy = "no-referrer"
+  # The HTML contains the content policy for its inline CSS, script and font.
+  # frame-ancestors must be sent as a response header.
+  Content-Security-Policy = "frame-ancestors 'none'"

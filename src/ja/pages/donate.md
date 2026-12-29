@@ -1,69 +1,69 @@
 ---
-title: Donate
+title: 寄付
 permalink: /ja/donate/
-metaDesc: Donate to Open Web Advocacy
+metaDesc: Open Web Advocacyに寄付する
 layout: layouts/page.njk
 translated: false
 ---
 
-Help make a difference for the future of the web! 
+ウェブの未来に変化をもたらしましょう！
 
 <div class="prom-banner">
     <p class="x-illustration"><img src="/images/donate.svg" alt="" /></p>
-    <p>If you love what we're doing and would like to support our work, please consider
-        <a href="https://www.paypal.com/donate/?hosted_button_id=3FD5DUWT4DNBG">making a donation</a> or by getting your company to support us.</p>
-    <p>OWA is a registered not-for-profit fighting for the Web against heavily financed gatekeepers
-      to ensure the future of Browser competition and Web Apps</p>
+    <p>私たちの活動に共感し、支援したいと思っていただけましたら、ぜひ<a href="https://www.paypal.com/donate/?hosted_button_id=3FD5DUWT4DNBG">寄付</a>をご検討いただくか、あるいは所属されている企業を通じてご支援いただければ幸いです。</p>
+    <p>OWAは、潤沢な資金を持つゲートキーパーに対抗し、ウェブのために闘う登録済みの非営利団体です。ブラウザ間の競争とウェブアプリの未来を確かなものにすることを目指しています。</p>
     <div>
-        <p><a href="https://www.paypal.com/donate/?hosted_button_id=3FD5DUWT4DNBG" class="donate-button">Donate Now
+        <p><a href="https://www.paypal.com/donate/?hosted_button_id=3FD5DUWT4DNBG" class="donate-button">今すぐ寄付する
             <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 16 16 12 12 8"></polyline><line x1="8" y1="12" x2="16" y2="12"></line></svg>
         </a></p>
     </div>
 </div>
 
-For **US tax deductible donations** see below.
+**米国での税控除対象となる寄付**については、以下をご覧ください。
 
-## US Residents
+## 米国居住者向けの情報
 
-Open Web Advocacy operates under the fiscal sponsorship of [Aspiration](https://aspirationtech.org/) in the US (EIN: 91-2106274), a US 501(c)(3) charity. Aspiration maintains full discretion over how funds are ultimately used to best advance that mission, whether or not they are granted to OWA.
+Open Web Advocacyは、米国の501(c)(3)慈善団体である[Aspiration](https://aspirationtech.org/)（EIN: 91-2106274）の財政的スポンサーシップの下で活動しています。
+Aspirationは、その使命を最も効果的に推進するために資金をどのように使用するかについて完全な裁量権を有しており、これには資金をOWAに交付するか否かの決定も含まれます。
 
-Please consult a tax professional regarding the deductibility of donations in your local jurisdiction.
+寄付金の控除の可否については、お住まいの地域の税務専門家にご相談ください。
 
 <div class="prom-banner">
   <p class="x-illustration"><img src="/images/donate.svg" alt="" /></p>
   <div>
-    <p>Aspiration can accept a wide variety of donation types including:</p>
+    <p>Aspirationでは、以下をはじめとする多種多様な寄付を受け付けています。</p>
     <ul>
-      <li><p><strong>Bank Transfer / Wire Transfer / EFT</strong><br>
-      For banking details, please <a href="mailto:donations-owa@aspirationtech.org">email us</a>.</p>
+      <li><p><strong>銀行振込・電信送金・電子資金移動（EFT）</strong><br>
+      銀行口座情報については、<a href="mailto:donations-owa@aspirationtech.org">メール</a>にてお問い合わせください。</p>
       </li>
-      <li><p><strong>Donor Advised Funds</strong><br>
-      Please make the donation out to Aspiration (EIN: 91-2106274). In the details please write &quot;To further OWA&#39;s charitable purpose&quot;.</p>
+      <li><p><strong>寄付者助言基金（DAF）</strong><br>
+      寄付の宛先は「Aspiration」（EIN: 91-2106274）としてください。また、詳細欄には「OWAの慈善目的を推進するため（“To further OWA's charitable purpose”）」と明記してください。</p>
       </li>
       <li><p><strong>Benevity</strong><br>
-      You can donate to Aspiration on <a href="https://benevity.com/">Benevity</a> (EIN: 91-2106274). In the details please write "To further OWA's charitable purpose".</p>
+      <a href="https://benevity.com/">Benevity</a>を通じてAspirationに寄付を行うことができます（EIN: 91-2106274）。
+      You can donate to Aspiration on <a href="https://benevity.com/">Benevity</a> (EIN: 91-2106274). 詳細欄には「OWAの慈善目的を推進するため（“To further OWA's charitable purpose”）」と明記してください。</p>
       </li>
-      <li><p><strong>Matching Gifts</strong><br>
-      You may be able to double or triple your gift through your employer’s matching gift program. Contact your employer’s social impact team or HR team to see if they match. Aspiration supports Benevity, see above. If they use another platform, <a href="mailto:donations-owa@aspirationtech.org">let us know</a>!</p>
+      <li><p><strong>マッチングギフト</strong><br>
+      勤務先の「マッチングギフト（寄付金上乗せ）」制度を利用することで、ご寄付の額を2倍、あるいは3倍にできる可能性があります。勤務先の社会貢献担当部署や人事部に、こうした制度があるかどうかをご確認ください。
+      Aspirationは「Benevity」というプラットフォームに対応しています（詳細は上記をご覧ください）。もし勤務先が別のプラットフォームを利用されている場合は、<a href="mailto:donations-owa@aspirationtech.org">ぜひお知らせください</a>！</p>
       </li>
       <li>
         <p>
           <strong>Check / Stock / Crypto / Other</strong>
           <br>
-          For details please
-          <a href="mailto:donations-owa@aspirationtech.org">email us</a>.
+          詳細は<a href="mailto:donations-owa@aspirationtech.org">メール</a>にてお問い合わせください。.
         </p>
       </li>
     </ul>
     <div class="donation-details">
-      <div><strong>Donation Details</strong></div>
+      <div><strong>寄付の詳細情報</strong></div>
       <table>
         <tr>
-          <th scope="row">Name</th>
+          <th scope="row">団体名</th>
           <td>Aspiration</td>
         </tr>
         <tr>
-          <th scope="row">Address</th>
+          <th scope="row">住所</th>
           <td>1300 Evans Ave #880264 San Francisco, CA 94188</td>
         </tr>
         <tr>
@@ -71,7 +71,7 @@ Please consult a tax professional regarding the deductibility of donations in yo
           <td>91-2106274</td>
         </tr>
         <tr>
-          <th scope="row">Purpose</th>
+          <th scope="row">目的</th>
           <td>"To further OWA's charitable purpose"</td>
         </tr>
       </table>

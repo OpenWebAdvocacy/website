@@ -3,7 +3,7 @@ title: 寄付
 permalink: /ja/donate/
 metaDesc: Open Web Advocacyに寄付する
 layout: layouts/page.njk
-translated: false
+translated: true
 ---
 
 ウェブの未来に変化をもたらしましょう！

@@ -1,147 +1,129 @@
 ---
-title: Glossary
+title: 用語集
 permalink: /ja/glossary/
-metaDesc: Learn language used in Open Web Advocacy's efforts.
+metaDesc: Open Web Advocacyの取り組みでよく用いられている言葉についての説明。
 layout: layouts/page.njk
-translated: false
+translated: true
 ---
 
 <dl class="glossary">
-  <dt id="third-party-browser">Third Party Browser</dt>
+  <dt id="third-party-browser">第三者製ブラウザ</dt>
   <dd>
-    <p>A web browser developed by a company other than the gatekeeper
-    which includes a layout engine and rendering engine either selected or built by the company.</p>
+    <p>ゲートキーパー以外の企業によって開発されたウェブブラウザであり、当該企業が選択または構築したレイアウトエンジンおよびレンダリングエンジンを備えているもの。</p>
   </dd>
 
-  <dt id="native-app">Native App</dt>
+  <dt id="native-app">ネイティブアプリ</dt>
   <dd>
-    <p>An app written using a gatekeeper’s proprietary frameworks and APIs which are
-    provided by the operating system.
-    On iOS (Apple’s operating system for iPhone and iPad) these are
-    exclusively delivered through Apple’s App Store, with the exception of
-    <a href="https://support.apple.com/en-gb/118110">certain jurisdictions</a>.</p>
+    <p>
+      オペレーティングシステムを提供する<a
+        href="#gatekeeper">ゲートキーパー</a>独自のフレームワークやAPIを用いて作成されたアプリ。iOS（iPhoneおよびiPad向けのApple製オペレーティングシステム）の場合、こうしたアプリは、<a
+        href="https://support.apple.com/en-gb/118110">一部の管轄区域</a>を除き、Appleの「App Store」を通じてのみ提供される。
+    </p>
   </dd>
 
-  <dt id="web-app">Web App</dt>
+  <dt id="web-app">ウェブアプリ</dt>
   <dd>
-    <p>A Web Application, Web App or Progressive Web App (PWA) is an application developed using Web technologies, such as HTML, CSS, JavaScript and WebAssembly. Web Apps use Web Browsers as the <strong>engine</strong> to run the Web App. The capabilities of a Web Apps depends on the level of advancement of the Web Browser that they run on. Web Assembly allows developers to bring existing software, for example game engines or photoshop, and port/convert them so they run on the web or as a web-app.</p>
+    <p>
+      HTML、CSS、JavaScript、WebAssemblyといったウェブ技術を用いて開発されるアプリケーションのこと。ウェブブラウザをその<strong>実行エンジン</strong>として利用する。
+      ウェブアプリの機能は、それが動作するウェブブラウザがどれだけ高度であるかに依存する。WebAssemblyを活用することで、開発者は既存のソフトウェア（ゲームエンジンやPhotoshopなど）をウェブ上、あるいはウェブアプリとして動作するように移植・変換することが可能である。
+    </p>
 
-    <p>Web Apps can be made to run offline, can run as smoothly as native apps and can support high performance applications, but this functionality depends on the Web Browser. Web Apps offer more privacy and security than native apps. Web Apps are universal, in that they can be written once and then run on all devices. This is in comparison with native apps that have to be rewritten for each platform that they target.</p>
+    <p>
+      ウェブアプリはオフラインで動作するように構築でき、ネイティブアプリと同程度にスムーズに実行可能で、高性能なアプリケーションにも対応できるが、こうした機能はウェブブラウザに依存する。
+      ウェブアプリは、ネイティブアプリに比べてプライバシーやセキュリティの面で優れている。また、ウェブアプリは汎用性が高く、一度作成すればあらゆるデバイスで実行可能である。これに対し、ネイティブアプリは、対応するプラットフォームごとに作り直す必要がある。
+    </p>
 
-    <p>To the end user a well written Web App should be indistinguishable from a native app.</p>
+    <p>エンドユーザーにとって、適切に構築されたウェブアプリは、ネイティブアプリと見分けがつかないものであるべきだ。</p>
   </dd>
 
-  <dt id="webview-browser">WebView Browser</dt>
+  <dt id="webview-browser">WebViewブラウザ</dt>
   <dd>
-    <p>A web browser that does not include its own engine, and instead uses an engine or an unmodified <strong>Webview</strong> provided by the OS. For example, all browsers on iOS other than Safari on iOS are WebView browsers, in that they do not render the website or run the code for the site and instead hand that job onto Safari WebView.</p>
+    <p>
+      独自のエンジンを搭載せず、OSが提供するエンジンや未修正の<strong>WebView</strong>を利用するウェブブラウザ。例えば、iOSにおけるSafari以外のブラウザはすべて「WebViewブラウザ」に該当する。これらは、ウェブサイトのレンダリングやサイト上のコード実行を自ら行うのではなく、その処理をSafariのWebViewに委ねているからである。
+    </p>
   </dd>
 
-  <dt id="pwa">PWA (Progressive Web App)</dt>
+  <dt id="pwa">PWA（プログレッシブウェブアプリ / Progressive Web App）</dt>
   <dd>
-    <p>Can be used interchangeably with Web App, although PWA is used to describe modern Web
-    Apps with functionality that is typically associated with native apps rather than websites
-    (i.e. installation on device, Offline Storage, Device API access etc).</p>
+    <p>
+      「ウェブアプリ」とおおよそ同じ意味だが、「PWA」という語は、とくにネイティブアプリによく見られるような機能（デバイスへのインストール、オフラインストレージ、デバイスAPIへのアクセスなど）を備えた、現代的なウェブアプリを指すために使われる。
+    </p>
   </dd>
 
-  <dt id="gatekeeper">Gatekeeper</dt>
+  <dt id="gatekeeper">ゲートキーパー（門番）</dt>
   <dd>
-    <p>The company that controls the operating system and the apps that run on that operating
-    system (i.e. Apple with iOS, Google with Android).</p>
+    <p>オペレーティングシステムと、そのオペレーティングシステム上で動作するアプリを管理・支配している企業。iOSを擁するApple、Androidを擁するGoogleなどがこれに該当する。</p>
+    <p>なお、本ページではモバイルOSに絞って説明しているが、EUのDMA等においてはOSに限らない検索・SNS・アプリストア等の主要なプラットフォームの事業者全般を指すことが多い。</p>
   </dd>
 
-  <dt id="hotseat">Hotseat</dt>
+  <dt id="hotseat">ホットシート（特等席）</dt>
   <dd>
-    <p>The <strong>hotseat</strong> refers to the set of app icons located on the dock at the bottom of the homescreen on both iOS and Android devices. These icons have the advantage of always being shown regardless of which homescreen the user is on. This is prized real estate for any commonly used app.</p>
-    <p>On all Apple devices and many Android devices, the gatekeeper’s browser is placed in the hotseat via the default setup of the device.</p>
+    <p>
+      iOSおよびAndroidデバイスのホーム画面下部にあるドックに配置されたアプリのアイコン群のこと。これらのアイコンは、ユーザーがどのホーム画面ページを表示していても常に表示され続けるという利点がある。頻繁に使用するアプリを配置するための、いわば「特等席」とも呼べる非常に価値の高いスペースである。
+    </p>
+    <p>すべてのApple製デバイスおよび多くのAndroidデバイスにおいて、ゲートキーパーのブラウザは、デバイスのデフォルト設定を通じて、このホットシートに配置されている。</p>
   </dd>
 
-  <dt id="browser-vendor">Browser Vendor</dt>
+  <dt id="browser-vendor">ブラウザベンダー</dt>
   <dd>
-    <p>The entity that makes the browser.</p>
+    <p>ブラウザを開発・提供する企業や団体（事業体）のこと。</p>
   </dd>
 
-  <dt id="default-browser">Default Browser</dt>
+  <dt id="default-browser">デフォルトのブラウザ</dt>
   <dd>
-    <p>A user’s default browser.</p>
+    <p>ユーザーのデフォルトのブラウザのこと。</p>
 
-    <p>When a user taps a link, the link’s target website will open in the user’s
-    current default browser separately from any app.</p>
+    <p>ユーザーがリンクをタップしたとき、そのリンク先のウェブサイトは普通、アプリとは別に、ユーザーが現在デフォルトのブラウザとして設定しているブラウザで開く。</p>
 
-    <p>For example, when a user receives a message containing a link and they tap on it,
-    the focused application will change from their SMS application to the Default Browser
-    (e.g. Firefox) and the website will load in that browser outside of the app.</p>
+    <p>
+      例えば、ユーザーがリンクを含むメッセージを受け取り、そのリンクをタップすると、フォーカスされているアプリケーションがSMSアプリからデフォルトのブラウザ（Firefoxなど）に切り替わり、そのブラウザ上でウェブサイトが読み込まれる。
+    </p>
 
-    <p>This is the default behaviour of operating systems since the 90s and preserves user
-    choice in browsers. It also ensures the privacy and security settings of their browser
-    (including extensions) are applied when browsing sites from these links. This default
-    behaviour enables browser competition and respects user choice.</p>
+    <p>
+      これは90年代以降のオペレーティングシステムにおける標準的な、ブラウザに関するユーザーの選択を尊重する挙動である。また、このようなリンクからサイトを閲覧する際に、ブラウザ（拡張機能を含む）のプライバシー設定やセキュリティ設定が確実に適用されるようにもなっている。
+      この標準的な挙動は、ブラウザ間の競争を促進し、ユーザーの選択を尊重するものである。</p>
 
-    <p>Mobile operating systems do not always respect this choice.</p>
+    <p>モバイル端末のオペレーティングシステムは、この選択を常に尊重するとは限らない。</p>
   </dd>
 
-  <dt id="remote-tab-iab">Remote Tab IAB</dt>
+  <!-- 訳注: In-App Browserは英語版にはない項目ですが、説明の簡略化のために別立てします -->
+
+  <dt id="in-app-browser">アプリ内ブラウザ（In-App Browser）</dt>
   <dd>
-    <p>A tab from a real browser, but shown inside an app.
-
-    <p>This can occur when a user taps a link and the website loads within the current
-    application (i.e. it does not switch to a browser application) but the site is still
-    rendered using the user’s chosen (default) browser. Twitter for Android implements
-    this pattern using Chrome Custom Tabs (&ldquo;CCT&rdquo;) in the default configuration. It is
-    important to note that while CCT contains the word Chrome, under default settings
-    it will load the users’ default browser even if it is not-chromium, for example
-    Firefox (Gecko).</p>
-
-    <p>User’s default browser choices &mdash; whether Firefox, Edge, Chrome, or Opera &mdash;
-    are respected when the user’s default browser is &ldquo;projected&rdquo; through a Remote Tab
-    IAB. This behaviour strikes a balance between developer interests in not &ldquo;losing&rdquo;
-    users to external applications (browsers) and the user’s agency in choosing and
-    configuring their own browser.</p>
-
-    <p>By default this does not undermine user choice, however on Android there is an
-    option in CCT, which is the component that is used to enable Remote Tab IAB to
-    specify a single engine. This can be used to undermine user choice like in the
-    Android Google Search App. On iOS this always uses Safari whether or not it is
-    the user’s default browser, disrespecting the choices of users that select
-    different default browsers.</p>
+    <p>ユーザーがアプリ内のリンクをタップしたとき、ウェブブラウザアプリに遷移せず、現在使用中のアプリ内でウェブサイトが読み込まれる仕組みのこと。In-App Browserを略した「IAB」と表記されることもある。</p>
   </dd>
 
-  <dt id="webview-iab">WebView IAB</dt>
+  <!-- 訳注: Remote Tab IAB・WebView IABは用語集にしては長過ぎる上にIT用語が多いため、理解しやすさのために大幅に改変しています。 -->
+
+  <dt id="remote-tab-iab">リモートタブ型アプリ内ブラウザ</dt>
   <dd>
-    <p>An OS-Provided Component for Rendering Web Content.</p>
+    <p>
+      <a
+        href="#in-app-browser">アプリ内ブラウザ</a>のうち、その描画にユーザーが選択した（デフォルトの）ブラウザが使用されるもののこと。この仕組みにより、ユーザーの主体的なブラウザ選択の尊重と、開発者側の「外部のブラウザアプリへの離脱を防ぎたい」という意図のバランスを取ることができる。
+    </p>
+    <p>Androidでは「カスタムタブ」と呼ばれる仕組みにより、リモートタブ型アプリ内ブラウザを実現することができる。しかし、これには特定の描画エンジンを強制するオプションが存在し、ユーザーの選択を無効化することもできる。</p>
+    <p>iOSでは、ユーザーがデフォルトのブラウザを何に設定しているかに関わらず、常にSafariが使用される。これは、Safari以外のブラウザをデフォルトとして選択しているユーザーの意向を尊重していないと言える。</p>
+  </dd>
 
-    <p>Many apps provide an IAB based on the OS-provided webview component. Historically,
-    this was grounded in reasonable motivations by app authors, but as Remote Tab Browsers
-    have become available, the problems with WebVIew IABs have become evident.</p>
-
-    <p>Apps that implement WebView IABs:</p>
-
+  <dt id="webview-iab">WebView型アプリ内ブラウザ</dt>
+  <dd>
+    <p>
+      <a href="#in-app-browser">アプリ内ブラウザ</a>のうち、その描画にOSが提供するWebViewが使用されるもののこと。かつてはアプリ開発者にとって合理的な選択だったが、<a
+        href="#remote-tab-iab">リモートタブ型</a>が登場した現在、WebView型アプリ内ブラウザには以下を始めとした多くの問題点が浮き彫りになっている。
+    </p>
     <ol>
-      <li>Do not respect the user’s choice of browser, undermining competition.</li>
-      <li>Reduce functionality relative to &ldquo;real&rdquo; browsers. WebViews are not designed
-      to be drop-in replacements for browsers, and significant work is needed to fill in the gaps;
-      work that many apps do not put in.</li>
-
-      <li>Rely on the operating system to update the WebView component, potentially exacerbating
-      security risks that real browser vendors do work to mitigate.</li>
-
-      <li>Can MITM (Man in the middle) connections to third parties, which means they can
-      intercept all data sent and received to the website without the User’s knowledge or
-      consent. This creates silent tracking/privacy & security risks.</li>
-
-      <li>Can monitor every click, tap, input and interaction with a WebView.</li>
-
-      <li>May not mitigate known security risks in outdated system WebViews (e.g. on older
-        devices), putting users at high risk compared to loading websites in real browser.</li>
-
-      <li>May fail to implement key features (e.g., Push Notifications), despite the underlying
-       WebView providing APIs that would allow it.</li>
+      <li>ユーザーが選択したブラウザを尊重せず、競争を阻害する</li>
+      <li>本格的なブラウザと比較して機能が制限される</li>
+      <li>アクセス先とのやり取りをユーザーに知られず傍受・<ruby>改竄<rp>(</rp><rt>かいざん</rt><rp>)</rp></ruby>できる</li>
+      <li>WebView内でユーザーがどのような操作をしたか監視できてしまう</li>
+      <li>古いWebViewでは既知のセキュリティリスクが修正されていない場合があり、本格的なブラウザと比較してユーザーを高いリスクにさらすことになる</li>
     </ol>
 
-    <p>WebViews are not fully functioning browsers and applications that use them when Remote
-    Tab IAB systems are available are undermining user’ choice in browsers. They also may
-    damage the wider Web ecosystem by causing bugs and removing functionality critical to the content they load.</p>
+    <p>
+      WebViewはそのままブラウザの代わりになるものではない。<a
+        href="#remote-tab-iab">リモートタブ型</a>が利用可能であるにも関わらずWebView型アプリ内ブラウザを使用することは、ブラウザを選択するユーザーの権利を損なうものである。また、バグを引き起こしたり、読み込まれるコンテンツにとって不可欠な機能が不足していることで、より広範なウェブの環境全体に悪影響を及ぼす可能性もある。
+    </p>
 
-    <p>A variant of System WebView IABs are IABs built on application-provided browser
-    engines (e.g., Mozilla’s GeckoView, which can be embedded in many native apps).</p>
+    <p>WebView型アプリ内ブラウザの派生型として、アプリが独自にブラウザエンジン（例：Mozillaの「GeckoView」）を組み込むものも存在する。</p>
   </dd>
 </dl>

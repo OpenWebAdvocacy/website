@@ -66,7 +66,7 @@ WebKitは、SafariおよびLinuxやmacOS上のいくつかの小規模ブラウ�
 > …**iOSではWebKitに文字通り競争相手が存在しない**。Appleが競争を許可していないため、Safariを改善するインセンティブは、本来あるべき水準よりもはるかに弱い
 > <cite>[Chris Coyier - CSS Tricks](https://css-tricks.com/ios-browser-choice)<br>（強調を追加）</cite>
 
-> Gruberが都合よく触れなかったのは、Appleが**iOSでサードパーティ製のブラウザエンジンを禁止していることが、ウェブアプリのイノベーションを抑圧している**という点だ
+> Gruberが都合よく触れなかったのは、Appleが**iOSで第三者製のブラウザエンジンを禁止していることが、ウェブアプリのイノベーションを抑圧している**という点だ
 > <cite>[Richard MacManus - NewsStack](https://thenewstack.io/apples-browser-engine-ban-is-holding-back-web-app-innovation)<br>（強調を追加）</cite>
 
 このような禁止を課している他の主要なオペレーティングシステムはありません。Windows、Android、Linux、そしてApple自身のmacOSはいずれも、ブラウザベンダーが独自のエンジンを選択し変更することを可能にしています。iOS上の競合ブラウザは、内部的にはすべてSafariと本質的に同じです。このブラウザに対する禁止はAppleのiOSに固有のものです。
@@ -109,7 +109,7 @@ Appleは、少なくとも2024年6月の時点で、これらの障壁を完全�
 現在もiOS上で第三者製エンジンを阻んでいる、最も重要な障壁には次のものがあります。
 
 * [**既存のEUユーザーの切り捨て**](https://open-web-advocacy.org/apple-dma-review/#allow-browser-vendors-to-keep-their-existing-EU-customers): Appleは、独自エンジンを使用するために、ブラウザベンダーに全く新しいアプリの作成を強制します。これは、既存のEUユーザーをすべて切り捨て、ゼロからやり直さなければならないことを意味します。  
-* [**Web開発者によるテスト**](https://open-web-advocacy.org/apple-dma-review/#must-not-use-browser-engine-of-operating-system:~:text=Finally%2C%20of%20the%20millions%20of%20web%20developers%20and%20businesses%20outside%20the%20EU%20who%20serve%20EU%20customers%2C%20but%20do%20not%20live%20in%20the%20EU%2C%20should%20Apple%20really%20be%20able%20to%20make%20it%20impossible%20for%20them%20to%20effectively%20test%20their%20software%20on%20competing%20browsers%3F): Appleは、EU外のネイティブアプリ開発者に対してEU向けの特有の機能をテストすることを認めている一方で、iOS上でサードパーティ製ブラウザエンジンを使ってソフトウェアをテストするための仕組みは提供していません。Appleはワークショップの場で、この点については今後アップデートがあると述べたものの、それ以降、具体的な詳細は一切示されていません。  
+* [**Web開発者によるテスト**](https://open-web-advocacy.org/apple-dma-review/#must-not-use-browser-engine-of-operating-system:~:text=Finally%2C%20of%20the%20millions%20of%20web%20developers%20and%20businesses%20outside%20the%20EU%20who%20serve%20EU%20customers%2C%20but%20do%20not%20live%20in%20the%20EU%2C%20should%20Apple%20really%20be%20able%20to%20make%20it%20impossible%20for%20them%20to%20effectively%20test%20their%20software%20on%20competing%20browsers%3F): Appleは、EU外のネイティブアプリ開発者に対してEU向けの特有の機能をテストすることを認めている一方で、iOS上で第三者製ブラウザエンジンを使ってソフトウェアをテストするための仕組みは提供していません。Appleはワークショップの場で、この点については今後アップデートがあると述べたものの、それ以降、具体的な詳細は一切示されていません。  
 * [**EU外への長期旅行中の更新停止**](https://open-web-advocacy.org/apple-dma-review/#apple-should-not-break-updates-for-eu-residents-traveling-outside-the-eu): Appleは、EUのユーザーが30日以上EU外に滞在した場合に、ブラウザの更新（セキュリティパッチを含む）を無効化しないことを承認していません。これはセキュリティ対策とは程遠く、むしろ更新が行われないことでユーザーのセキュリティを積極的に低下させます。  
 * [**敵対的な契約条件**](https://open-web-advocacy.org/apple-dma-review/#Apples-new-browser-engine-entitlement-contract): Appleが課す契約条件は厳しく一方的なものであり、APIアクセスに関する規則は厳密な必要性を持ち比例原則に則ったセキュリティ対策に限られるべきだとするDMAの要件と矛盾しています。
 

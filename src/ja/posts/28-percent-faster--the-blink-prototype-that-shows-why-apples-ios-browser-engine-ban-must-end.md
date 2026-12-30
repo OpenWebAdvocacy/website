@@ -75,9 +75,9 @@ iOS上の他のすべてのブラウザも、Safariと同様に低性能です�
 これらは、Appleが競合するブラウザエンジンを17年間禁止してきたことによって、世界中の消費者や企業が負わされているコストを明確に示している資料のひとつです。
 
 Appleは、モバイルにおけるウェブ全体に天井を設けています。それにより、ウェブのパフォーマンス、機能、そして[セキュリティ](https://open-web-advocacy.org/blog/uk-regulators-final-verdict--apples-browser-engine-ban-harms-competition/#apple-security-justification-for-banning-rival-browser-engines)が大きく損なわれています。
-また、iOS向けに優れたブラウザを開発できる競合他社に市場シェアを奪われる恐れがないため、AppleがSafariに本格的に投資する意欲は低い状態にあります。ウェブ自体がプラットフォームであるため、これらの現状は、ブラウザの提供者とそのユーザーだけでなく、ウェブに依存するすべての企業に損害を与えています。
+また、iOS向けに優れたブラウザを開発できる競合他社に市場シェアを奪われる恐れがないため、AppleがSafariに本格的に投資する意欲は低い状態にあります。ウェブ自体がプラットフォームであるため、これらの現状は、ブラウザベンダーとそのユーザーだけでなく、ウェブに依存するすべての企業に損害を与えています。
 
-[EU](https://open-web-advocacy.org/blog/apples-browser-engine-ban-persists-even-under-the-dma/)や[日本](https://open-web-advocacy.org/ja/blog/how_apples_key_tactic_could_prevent_japans_smartphone_act_from_improving_browser_competition/)のような、Appleがブラウザ提供者に独自のエンジンの使用を許可することを法的に義務付けている地域でさえも、[Appleが設けた障壁により、ブラウザ提供者が独自のブラウザエンジンをiOSに移植することが阻まれています](https://open-web-advocacy.org/blog/apples-browser-engine-ban-persists-even-under-the-dma/)。
+[EU](https://open-web-advocacy.org/blog/apples-browser-engine-ban-persists-even-under-the-dma/)や[日本](https://open-web-advocacy.org/ja/blog/how_apples_key_tactic_could_prevent_japans_smartphone_act_from_improving_browser_competition/)のような、Appleがブラウザベンダーに独自のエンジンの使用を許可することを法的に義務付けている地域でさえも、[Appleが設けた障壁により、ブラウザベンダーが独自のブラウザエンジンをiOSに移植することが阻まれています](https://open-web-advocacy.org/blog/apples-browser-engine-ban-persists-even-under-the-dma/)。
 
 ## ウェブに競争がもたらされるべき理由
 

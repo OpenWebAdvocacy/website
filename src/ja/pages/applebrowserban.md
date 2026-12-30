@@ -1,19 +1,24 @@
 ---
 title: Apple Browser Ban
 permalink: /ja/apple-browser-ban/
-metaDesc: 'Learn more about the #AppleBrowserBan campaign run by Open Web Advocacy.'
+metaDesc: 'Open Web Advocacyが展開する「#AppleBrowserBan」運動についてはこちらをご覧ください。'
 layout: layouts/page.njk
-translated: false
+translated: true
 ---
 
-Apple's ban of third party browsers on iOS is deeply anti-competitive, starves the Safari/WebKit team of funding and has stalled innovation for the past 10 years and prevented Web Apps from taking off on mobile.
+Appleによる第三者製ブラウザの禁止は、極めて反競争的な行為です。この行為はSafari/WebKitチームの資金を奪い、過去10年間にわたってイノベーションを停滞させ、モバイルにおけるウェブアプリの普及を阻んでいます。
 
-## What is the Apple browser ban?
+## Apple Browser Banとは？
 
-You might wonder what we're talking about: Chrome, Firefox and others are available in the Apple App Store! All is not what it seems.
+<!-- 訳注: “Apple Browser Ban”はハッシュタグにも使われていること・平易で簡潔な英語であることを鑑みてあえてそのままとしています。 -->
 
-When you download Chrome, Firefox or any other browser that isn't Safari on an Apple device, that browser is forced to use Safari's rendering engine WebKit. Chrome normally uses Blink, as part of the Chromium project, while Firefox uses Gecko. However, Apple will not allow those browsers to use their own engines. Without the ability to use their own engines, those browsers are unable to bring you their latest and greatest features, and can only go so far as whatever WebKit has added.
+「一体何のことだ？」と思われるかもしれません。確かに、AppleのApp Storeには、ChromeやFirefox、そしてその他のブラウザが表示されています。しかし、見えているものが全てとは限らないのです。
 
-This behaviour is anti-competitive, and lessens the web experience for users on Apple devices.
+Apple製のモバイル端末でChromeやFirefoxといったSafari以外のブラウザをダウンロードしたとき、それらのブラウザはSafariの描画エンジンである「WebKit」の使用を強制されます。
+普通、Chromeは描画エンジンとしてChromiumプロジェクトの一部である「Blink」を、Firefoxは描画エンジンとして「Gecko」をそれぞれ使用しています。しかし、AppleはChromeやFirefoxなどにそういった独自の描画エンジンを利用することを認めていないのです。
+独自のエンジンを使用できないブラウザは、最新かつ最高の機能を提供することができず、WebKitに追加された範囲でしか機能できません。
 
-You can read more about this behaviour in our [Walled Gardens Report](/walled-gardens-report/), and also show your understanding and support of lifting the Apple browser ban by using the hashtag #AppleBrowserBan.
+こうした振る舞いは競争を阻害するものであり、Apple製デバイスを利用するユーザーのウェブ体験を損なっています。
+
+これらの振る舞いについての詳細は、当団体による[ウォールド・ガーデン報告書（英語版）]({{ '/walled-gardens-report/' | locale_url }})でご確認いただけます。「Apple Browser Ban」の撤廃に対するご理解とご支援を表明いただく際は、ぜひハッシュタグ「#AppleBrowserBan」をご活用ください。
+

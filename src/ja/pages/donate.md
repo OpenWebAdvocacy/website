@@ -48,9 +48,9 @@ Aspirationは、その使命を最も効果的に推進するために資金を�
       </li>
       <li>
         <p>
-          <strong>Check / Stock / Crypto / その他</strong>
+          <strong>小切手・株式・暗号資産・その他</strong>
           <br>
-          詳細は<a href="mailto:donations-owa@aspirationtech.org">メール</a>にてお問い合わせください。.
+          詳細は<a href="mailto:donations-owa@aspirationtech.org">メール</a>にてお問い合わせください。
         </p>
       </li>
     </ul>
@@ -91,14 +91,14 @@ Open Web Advocacyは、規制当局、政策立案者、企業、そして一般
 * [Appleは、EUにおける主要なウェブアプリ機能を削除するという決定を撤回した](https://open-web-advocacy.org/blog/apple-backs-off-killing-web-apps/)  
 * [Appleは、EUにおいてブラウザエンジンを排除することを禁じられた](https://open-web-advocacy.org/apple-dma-review/)  
 * [Appleは、日本においてブラウザエンジンを排除することを禁じられた](https://open-web-advocacy.org/blog/japan-apple-must-lift-engine-ban-by-december/)  
-* [Apple、ブラウザベンダーがEU域外で自社のブラウザをテストできるようになった](https://open-web-advocacy.org/blog/owa-2024-review/#got-apple-to-let-browser-vendors-test-their-own-browsers)  
+* [Appleは、ブラウザベンダーがEU域外で自社のブラウザをテストすることを認めるようになった](https://open-web-advocacy.org/blog/owa-2024-review/#got-apple-to-let-browser-vendors-test-their-own-browsers)  
 * [Appleは、Safariがデフォルトのブラウザに設定されている場合でも、デフォルトのブラウザを変更するオプションを隠さなくなった](https://open-web-advocacy.org/blog/owa-2024-review/#made-apple-fix-their-trick-of-hiding-the-default-browser-option-if-safari-was-the-default)  
 * [AppleはiOS版Safariにプッシュ通知を導入した](https://open-web-advocacy.org/blog/uk-regulators-final-verdict--apples-browser-engine-ban-harms-competition/#:~:text=Two%20weeks%20later%20\(and%20after%20more%20than%20a%20decade%20of%20refusing%20to%20do%20so\)%2C%20Apple%20quietly%20began%20work%20on%20push%20notifications%20for%20iOS%20Safari.)  
 * [AppleはiOSに、グローバルなデフォルト設定ページを導入した](https://open-web-advocacy.org/blog/apple-adopts-6-owa-choice-architecture-recommendations/#:~:text=The%20option%20to%20change%20default%20browser%20should%20be%20moved%20out%20of%20the%20browser%20settings%20and%20into%20a%20centralised%20location.)  
 * [Appleは、EUのブラウザ選択画面で選ばれたブラウザをSafariの代わりにホーム画面下部のドック（ホットシート）に配置するようにした](https://open-web-advocacy.org/blog/owa-2024-review/#secured-hotseat-placement-on-the-eu-choice-screen)
 * [Googleは、EUのブラウザ選択画面で選ばれたブラウザをChromeの代わりにホーム画面下部のドック（ホットシート）に配置するようにした](/blog/google-backs-down--will-grant-hotseat-in-eu-browser-choice-screen/)
 
-ウェブは、モバイルアプリケーションのための極めて優れたプラットフォームとなり得えます。デスクトップ環境においてはすでに圧倒的な地位を占めており、ユーザーが費やす時間の7割以上がウェブ技術によって支えられています。ウェブには、単一のコードベースで一度構築すればあらゆるオペレーティングシステム上で円滑に動作するほか、強固なセキュリティ、高いパフォーマンス、幅広い相互運用性、そして「ゲートキーパー」に縛られない自由といった、数多くの本質的な利点があります。手数料も、アプリストアの規則も、アプリの審査も存在しません。消費者にとっては、より高品質で、より安全かつプライバシーが保護され、しかも安価なソフトウェアを利用できるという恩恵があります。開発者にとっては、ゲートキーパーによる手数料や検閲、管理を受けることなく、顧客と直接的な関係を築けるという恩恵があります。
+ウェブは、モバイルアプリケーションのための極めて優れたプラットフォームとなり得ます。デスクトップ環境においてはすでに圧倒的な地位を占めており、ユーザーが費やす時間の7割以上がウェブ技術によって支えられています。ウェブには、単一のコードベースで一度構築すればあらゆるオペレーティングシステム上で円滑に動作するほか、強固なセキュリティ、高いパフォーマンス、幅広い相互運用性、そして「ゲートキーパー」に縛られない自由といった、数多くの本質的な利点があります。手数料も、アプリストアの規則も、アプリの審査も存在しません。消費者にとっては、より高品質で、より安全かつプライバシーが保護され、しかも安価なソフトウェアを利用できるという恩恵があります。開発者にとっては、ゲートキーパーによる手数料や検閲、管理を受けることなく、顧客と直接的な関係を築けるという恩恵があります。
 
 しかし、こうした未来は、競争を阻害する行為によって妨げられています。私たちが力を合わせれば、状況を変え、ウェブがあらゆるプラットフォーム上で対等な条件で競争できる世界を築くことができるはずです。
 

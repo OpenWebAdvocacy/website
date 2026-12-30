@@ -1,68 +1,67 @@
 ---
-title: Privacy Policy
+title: プライバシーポリシー
 permalink: /ja/privacy/
-metaDesc: Learn about your privacy when using the Open Web Advocacy website.
+metaDesc: Open Web Advocacy Web サイトを使用する際のプライバシーについて。
 layout: layouts/page.njk
-translated: false
+translated: true
 ---
 
-This website is provided by the members of the Open Web Advocacy group.
+このウェブサイトは、Open Web Advocacyグループのメンバーによって提供されています。
 
-## What data we collect
+## 収集するデータ
 
-The personal data we collect from you includes:
+当団体が収集するお客様の個人データには、以下が含まれます。
 
-- Questions, queries or feedback you leave, including your name & email address if you contact us via email.
+- お客様から寄せられた質問、問い合わせ、またはフィードバック（メールでご連絡いただいた場合の氏名およびメールアドレスを含みます）。
 
-We use Netlify as our hosting provider for this website. Details regarding the information they collect can be found on their [data protection commitment page](https://www.netlify.com/gdpr-ccpa).
+本ウェブサイトでは、ホスティングプロバイダーとしてNetlifyを利用しています。同社が収集する情報に関する詳細は、Netlifyの[データ保護に関する取り組みのページ](https://www.netlify.com/gdpr-ccpa)でご確認いただけます。
 
-## Why we need your data
+## データ収集の目的
 
-We collect your personal data in order to:
+当団体は、以下の目的のために、お客様の個人データを収集します。
 
-- Gather feedback to improve our services.
-- Respond to any feedback you send us, if you’ve asked us to.
+- サービス向上のためのフィードバックを収集すること。
+- お客様からご要望があった場合に、お寄せいただいたフィードバックに対して回答すること。
 
-## What we do with your data
+## お客様のデータの取り扱いについて
 
-We will share your data if we are required to do so by law - for example, by court order, or to prevent fraud or other crime.
+法律により義務付けられている場合（裁判所の命令による場合や、詐欺その他の犯罪を防止する場合など）には、お客様のデータを共有することがあります。
 
-We will not:
+当団体は、以下のことは行いません。
 
-- Sell or rent your data to third parties.
-- Share your data with third parties for their marketing purposes.
+- お客様のデータを第三者に販売または貸与すること。
+- 第三者のマーケティング目的のために、お客様のデータを第三者と共有すること。
 
-## Linked content & services
+## リンク先のコンテンツおよびサービス
 
-If you follow a link to a service or website, that is not directly part of this https://open-web-advocacy.org website, you will be subject to the privacy terms of that service
-or website instead of the terms laid out here.
+本ウェブサイト（https://open-web-advocacy.org）の一部ではないサービスやウェブサイトへのリンク先に遷移した場合、そのサービスやウェブサイトには、本サイトに記載されている規約ではなく、当該サービスまたはウェブサイトのプライバシーポリシーが適用されます。
 
-### Commonly linked services
+### よくリンクされているサービス
 
-Below is a non-exhaustive list of services we knowingly link to within our site, along with that service's privacy terms:
+当サイト内でリンク先として設定している主なサービスと、各サービスのプライバシーポリシーは以下の通りです。
 
-- Discord - [Privacy Policy](https://discord.com/privacy)
-- Mastodon - [Privacy Policy](https://mastodon.social/privacy-policy)
-- Bluesky - [Privacy Policy](https://bsky.social/about/support/privacy-policy)
-- X - [Privacy Policy](https://x.com/en/privacy)
-- LinkedIn - [Privacy Policy](https://www.linkedin.com/legal/privacy-policy)
-- GitHub - [Privacy Policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+- Discord - [プライバシーポリシー](https://discord.com/privacy)
+- Mastodon - [プライバシーポリシー](https://mastodon.social/privacy-policy)
+- Bluesky - [プライバシーポリシー](https://bsky.social/about/support/privacy-policy)
+- X - [プライバシーポリシー](https://x.com/en/privacy)
+- LinkedIn - [プライバシーポリシー](https://www.linkedin.com/legal/privacy-policy)
+- GitHub - [プライバシーポリシー](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-## Children’s privacy protection
+## 子どものプライバシー保護
 
-Our services are not designed for, or intentionally targeted at, children 13 years of age or younger. We do not intentionally collect or maintain data about anyone under the age of 13.
+当社のサービスは、13歳以下の子どもを対象としておらず、また意図的に子どもをターゲットにしたものでもありません。当社は、13歳未満の人物に関するデータを意図的に収集・保持することはありません。
 
-## Contact us or make a complaint
+## お問い合わせ・苦情の申し立て
 
-Contact us via [contactus@open-web-advocacy.org](mailto:contactus@open-web-advocacy.org) if you:
+以下のような場合は、[contactus@open-web-advocacy.org](mailto:contactus@open-web-advocacy.org) までご連絡ください。
 
-- Have a question about anything in this privacy notice.
-- Think that your personal data has been misused or mishandled.
+- 本プライバシー通知の内容についてご質問がある場合。
+- ご自身の個人データが不適切に使用または取り扱われたとお考えの場合。
 
-If you have any concerns about our use of your personal information, you can make a complaint to us at the above email address or contact the local privacy authority for your region.
+当団体による個人情報の取り扱いについて懸念がある場合は、上記のメールアドレスから当団体へ苦情を申し立てるか、お住まいの地域のプライバシー保護当局へお問い合わせください。
 
-## Changes to this policy
+## 本ポリシーの変更
 
-We may change this privacy policy. In that case, the ‘last updated’ date at the bottom of this page will also change. Any changes to this privacy policy will apply to you and your data immediately.
+当社は、本プライバシーポリシーを変更することがあります。その場合、本ページ下部に記載されている「最終更新日」も更新されます。本プライバシーポリシーに加えられた変更は、お客様およびお客様のデータに対して直ちに適用されます。
 
-Last updated 31 March 2022
+最終更新日：2022年3月31日

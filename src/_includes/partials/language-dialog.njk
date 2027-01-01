@@ -4,8 +4,13 @@
   <h2 id="language-dialog-title">{{ content.languages }}</h2>
   <ul>
     {% for language in languages %}
+      {% set localizedUrl = page.url | locale_url(language.code) %}
+      {# locale_url gives every non-English page of a paginated template the same link, so swap the prefix instead #}
+      {% if pagination and page.lang != 'en' %}
+        {% set localizedUrl = page.url %}
+      {% endif %}
       <li>
-        <a rel="alternate" hreflang="{{ language.code }}" lang="{{ language.code }}" href="{{ page.url | locale_url(language.code) | language(language.code, page.lang) }}">{{ language.name }}</a>
+        <a rel="alternate" hreflang="{{ language.code }}" lang="{{ language.code }}" href="{{ localizedUrl | language(language.code, page.lang) }}">{{ language.name }}</a>
       </li>
     {% endfor %}
   </ul>

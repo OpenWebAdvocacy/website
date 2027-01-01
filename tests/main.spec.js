@@ -53,6 +53,14 @@ test.describe('translations', () => {
     await expect(header).not.toContainText('Japan');
   });
 
+  test('language links on a non-English tag page point to the same tag', async ({page}) => {
+    await page.goto('/ja/tag/apple/');
+    const dialog = page.locator('.language-dialog');
+    await expect(dialog.locator('a[hreflang="es"]')).toHaveAttribute('href', '/es/tag/apple/');
+    await expect(dialog.locator('a[hreflang="ja"]')).toHaveAttribute('href', '/ja/tag/apple/');
+    await expect(dialog.locator('a[hreflang="en"]')).toHaveAttribute('href', '/tag/apple/');
+  });
+
   test('translated news article has translated tag', async ({page}) => {
     await page.goto('/ja/blog/28-percent-faster--the-blink-prototype-that-shows-why-apples-ios-browser-engine-ban-must-end/');
 
